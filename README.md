@@ -159,7 +159,7 @@ Recent additions and updates to the [awesome-shizuku list](https://github.com/ti
 
 ### Productivity
 
-*   [ClipHistory](https://github.com/saroo98/cliphistory-android) - ClipHistory seamlessly saves the text you copy, so you can find and copy it again later. Works with any keyboard, with one-tap copy from Quick Settings and a super clean, highly customizable design. Passwords auto-delete if you want, and screenshots are blocked. Encrypted, private and 100% offline. `MIT`
+*   [Klipino](https://github.com/saroo98/klipino) - Offline clipboard history for text and pictures. Uses Shizuku to record copies in the background. Search, pin and organise entries in folders, then copy them again from Quick Settings with any keyboard. `GPL-3.0-only`
 
 ## Nov 07, 2026
 
