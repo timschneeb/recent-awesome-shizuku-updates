@@ -9,6 +9,7 @@ Recent additions and updates to the [awesome-shizuku list](https://github.com/ti
 ### AI agents
 
 *   [codex go](https://github.com/chongyangzhang92-hub/codex-go) - Runs Codex CLI natively on Android (10–17, ARM64) with an on-device Skydive-class background VirtualDisplay automation engine, Set-of-Mark vision grounding, 1-tap Shizuku shell bootstrap, and live BYOK multi-model switching. `Apache-2.0`
+*   [HachiNeo](https://github.com/chenshi723/hachineo) - Pure-native 144Hz Android AI coding workstation running official Antigravity CLI/Gemini and 329 no-root Termux tools locally, with Android 16+ Work Island and optional Shizuku wireless activation & device MCP. `AGPL-3.0`
 
 ## Dec 18, 2026
 
