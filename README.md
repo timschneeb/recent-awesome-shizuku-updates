@@ -1253,12 +1253,6 @@ Recent additions and updates to the [awesome-shizuku list](https://github.com/ti
 
 *   [Morphe](https://morphe.software/) - User-friendly YouTube patcher based on Universal-ReVanced-Manager `GPL-3.0` [(Source code)](https://github.com/MorpheApp/morphe-manager)
 
-## Dec 30, 2025
-
-### Power management
-
-*   [battery-stats-changer](https://github.com/superisuer/battery-stats-changer) - Open source app to visually change battery data via Shizuku `GPL-3.0`
-
 ## Older than one year
 
 This changelog only contains entries modified within the last year. 
