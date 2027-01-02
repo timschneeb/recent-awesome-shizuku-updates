@@ -10,6 +10,12 @@ Recent additions and updates to the [awesome-shizuku list](https://github.com/ti
 
 *   [ShizuShot](https://github.com/Y8765/ShizuShot) - Bypasses FLAG\_SECURE for screenshots and screen recording without root (Android 9 to 11 and 14 to 17+), with partial shapes, audio recording, custom gestures, and 20 languages `MIT`
 
+## Dec 30, 2026
+
+### Communication
+
+*   [SimBridge](https://github.com/ttabouch12/simbridge) - Uses the SIM of one Android phone on another over Wi-Fi: calls ring in the system Phone app, plus SMS, MMS and remote controls. Shizuku gives the SIM phone access to call audio, without root. `GPL-2.0-or-later`
+
 ## Dec 19, 2026
 
 ### AI agents
