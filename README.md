@@ -24,6 +24,10 @@ Recent additions and updates to the [awesome-shizuku list](https://github.com/ti
 
 ## Dec 26, 2026
 
+### File management
+
+*   [Restoid](https://github.com/hddq/restoid) - All-in-one encrypted, deduplicated Android data backup powered by restic `GPL-3.0`
+
 ### Network
 
 *   [PrivateForge](https://github.com/mk-forge/private-forge) - Rootless Android app that flips Private DNS based on the connected Wi-Fi with minimal battery usage. `MIT`
