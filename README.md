@@ -4,6 +4,12 @@ Recent additions and updates to the [awesome-shizuku list](https://github.com/ti
 
 
 
+## Jan 02, 2027
+
+### Miscellaneous
+
+*   [ShizuShot](https://github.com/Y8765/ShizuShot) - Bypasses FLAG\_SECURE for screenshots and screen recording without root (Android 9 to 11 and 14 to 17+), with partial shapes, audio recording, custom gestures, and 20 languages `MIT`
+
 ## Dec 19, 2026
 
 ### AI agents
