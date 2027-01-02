@@ -16,6 +16,12 @@ Recent additions and updates to the [awesome-shizuku list](https://github.com/ti
 
 *   [SimBridge](https://github.com/ttabouch12/simbridge) - Uses the SIM of one Android phone on another over Wi-Fi: calls ring in the system Phone app, plus SMS, MMS and remote controls. Shizuku gives the SIM phone access to call audio, without root. `GPL-2.0-or-later`
 
+## Dec 27, 2026
+
+### Installer & app stores
+
+*   [GitApps](https://github.com/lhjyxy/GitApps) - Android open-source app store for GitHub: no VPN needed in mainland China, Chinese search for English apps, full auto-translation, download/install/update in one place, supports Shizuku silent install; personalized recommendations coming soon. `GPL-3.0`
+
 ## Dec 19, 2026
 
 ### AI agents
