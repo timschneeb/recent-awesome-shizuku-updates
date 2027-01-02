@@ -22,6 +22,12 @@ Recent additions and updates to the [awesome-shizuku list](https://github.com/ti
 
 *   [GitApps](https://github.com/lhjyxy/GitApps) - Android open-source app store for GitHub: no VPN needed in mainland China, Chinese search for English apps, full auto-translation, download/install/update in one place, supports Shizuku silent install; personalized recommendations coming soon. `GPL-3.0`
 
+## Dec 26, 2026
+
+### Network
+
+*   [PrivateForge](https://github.com/mk-forge/private-forge) - Rootless Android app that flips Private DNS based on the connected Wi-Fi with minimal battery usage. `MIT`
+
 ## Dec 19, 2026
 
 ### AI agents
